@@ -107,6 +107,10 @@
 			ladder = true
 			vertical_slab = true
 
+		[entries.wood_type.boatload]
+			large_boat = true
+			furnace_boat = true
+
 		[entries.leaves_type.quark]
 			hedge = true
 			leaf_carpet = true

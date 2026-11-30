@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "qnQsVE2z",
       "slug": "quark",
-      "versionId": "pMjjsBGF",
-      "versionNumber": "4.1-488",
-      "filename": "Quark-4.1-488.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/qnQsVE2z/versions/pMjjsBGF/Quark-4.1-488.jar",
-      "sha1": "db882304edf822719b6f582b30a25c04b7f94889",
-      "sha512": "06f68ae18faa06497bf2495ef8c34b6f34cccd304939736e009aec024879b2998234bc4fedd7abd9125112e7c0afeb5fd7ddbcc54b6034bd4c95b479ed8880f4",
-      "fileSize": 15614268
+      "versionId": "PVhkl2hW",
+      "versionNumber": "4.1-489",
+      "filename": "Quark-4.1-489.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/qnQsVE2z/versions/PVhkl2hW/Quark-4.1-489.jar",
+      "sha1": "c23224423393312f5feaa25e8cd869fbb44b2f77",
+      "sha512": "7ca043eb92385cd56ffc3da33448026e6326fe7c30c3bdc5a36ece70ec858572bb40780055d6b8b6c3259beba66973de3d0047c6156aac46a334dea6eddf3055",
+      "fileSize": 13836984
     }
   },
   "dependents": [],

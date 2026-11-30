@@ -21,7 +21,7 @@ mipmapLevels:4
 narrator:0
 particles:0
 reducedDebugInfo:false
-renderClouds:"false"
+renderClouds:"true"
 renderDistance:16
 simulationDistance:16
 screenEffectScale:1.0
@@ -35,7 +35,7 @@ chatLinksPrompt:true
 discrete_mouse_scroll:false
 invertYMouse:false
 realmsNotifications:true
-showSubtitles:false
+showSubtitles:true
 directionalAudio:false
 touchscreen:false
 bobView:true
@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod_resources","moonlight:merged_pack","file/Farcrs Better Dirt - Modded Compat.zip","file/Farcr\u0027s Better Dirt V1.2.zip","file/Better Gravestones 1.1.zip","generated/fragmentum_layer","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/Farcr\u0027s Re-Crafted V2.28.1.zip"]
+resourcePacks:["vanilla","mod_resources","moonlight:merged_pack","file/Farcrs Better Dirt - Modded Compat.zip","file/Farcr\u0027s Better Dirt V1.2.zip","file/Better Gravestones 1.1.zip","generated/fragmentum_layer","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/Farcr\u0027s Re-Crafted V2.28.1.zip","scholar:colored_books","scholar:chiseled_bookshelf_colored_books"]
 incompatibleResourcePacks:["file/Farcrs Better Dirt - Modded Compat.zip","file/Better Gravestones 1.1.zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip"]
 lastServer:sftp://cicada.ultraservers.com:60002
 lang:en_us
@@ -204,6 +204,13 @@ key_key.jei.previousCategory:key.keyboard.page.up:SHIFT
 key_key.jei.nextCategory:key.keyboard.page.down:SHIFT
 key_key.jei.closeRecipeGui:key.keyboard.escape
 key_key.jei.copy.recipe.id:key.keyboard.unknown
+key_key.scholar.toggle_book_tools:key.keyboard.f1
+key_key.scholar.import_book:key.keyboard.f6
+key_key.scholar.export_book:key.keyboard.f7
+key_key.scholar.insert_empty_page_left:key.keyboard.insert:SHIFT
+key_key.scholar.remove_page_left:key.keyboard.delete:SHIFT
+key_key.scholar.insert_empty_page_right:key.keyboard.insert:ALT
+key_key.scholar.remove_page_right:key.keyboard.delete:ALT
 key_key.push_to_talk:key.keyboard.v
 key_key.whisper:key.keyboard.unknown
 key_key.mute_microphone:key.keyboard.m
@@ -249,7 +256,7 @@ soundCategory_block:1.0
 soundCategory_hostile:1.0
 soundCategory_neutral:1.0
 soundCategory_player:1.0
-soundCategory_ambient:0.5580985915492958
+soundCategory_ambient:0.4014084507042254
 soundCategory_voice:1.0
 modelPart_cape:true
 modelPart_jacket:true

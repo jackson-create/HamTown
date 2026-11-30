@@ -1355,7 +1355,7 @@
 	Forgotten = true
 	Foxhound = false
 	Shiba = false
-	Stonelings = true
+	Stonelings = false
 	Toretoise = true
 	Wraith = false
 
