@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod_resources","moonlight:merged_pack","file/Farcrs Better Dirt - Modded Compat.zip","file/Farcr\u0027s Better Dirt V1.2.zip","file/Better Gravestones 1.1.zip","generated/fragmentum_layer","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/Farcr\u0027s Re-Crafted V2.28.1.zip","scholar:colored_books","scholar:chiseled_bookshelf_colored_books"]
+resourcePacks:["vanilla","mod_resources","moonlight:merged_pack","file/Farcrs Better Dirt - Modded Compat.zip","file/Farcr\u0027s Better Dirt V1.2.zip","file/Better Gravestones 1.1.zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/Farcr\u0027s Re-Crafted V2.28.1.zip","scholar:colored_books","scholar:chiseled_bookshelf_colored_books"]
 incompatibleResourcePacks:["file/Farcrs Better Dirt - Modded Compat.zip","file/Better Gravestones 1.1.zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip"]
 lastServer:sftp://cicada.ultraservers.com:60002
 lang:en_us

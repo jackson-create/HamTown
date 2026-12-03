@@ -1,0 +1,23 @@
+{
+  "name": "Subtle Effects",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "4q8UOK1d",
+      "slug": "subtle-effects",
+      "versionId": "1Cj3QYAu",
+      "versionNumber": "1.15.3",
+      "filename": "SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/4q8UOK1d/versions/1Cj3QYAu/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "sha1": "886b352836f2453ed73e6b7b3142fdf34a6cdd72",
+      "sha512": "cdd70d36cd2837cf97b61c276b085d1517e3a4c04e495aa0da7f48af989900853f6e8ac248351d78b062bd08be7cbabc0826299e5d3afa44d94f38dc4cb83b53",
+      "fileSize": 3477966
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "optional"
+}

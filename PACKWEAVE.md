@@ -1,6 +1,6 @@
 # SteamedHams - The Pack
 
-**Minecraft 1.21.1 · NeoForge 21.1.267**, 92 mods (1 dependency), 5 resource packs, 4 shaders
+**Minecraft 1.21.1 · NeoForge 21.1.267**, 91 mods (1 dependency), 5 resource packs, 4 shaders
 
 ## Contents
 
@@ -42,7 +42,6 @@
 - [FerriteCore](https://modrinth.com/project/ferrite-core) `7.0.3-neoforge`
 - [Firefly Bush Backport](https://modrinth.com/project/firefly-bush-backport) `1.1.1`
 - [Fishermen's Trap [Neo/Fabric]](https://modrinth.com/project/fishermens-trap) `3.1.0`
-- [Fragmentum](https://modrinth.com/project/fragmentum) `5.4.0`
 - [Fzzy Config](https://modrinth.com/project/fzzy-config) `0.7.7+fix1+1.21+neoforge`
 - [Geckolib](https://modrinth.com/project/geckolib) `4.9.5`
 - [GraveStone Mod](https://modrinth.com/project/gravestone-mod) `neoforge-1.21.1-1.0.40`
@@ -72,7 +71,6 @@
 - [No Man's Land](https://modrinth.com/project/no-mans-land) `1.6.3`
 - [NoFun DnT](https://modrinth.com/project/nofun-dnt) `1.1+mod`
 - [Not Enough Animations](https://modrinth.com/project/not-enough-animations) `1.12.7`
-- [Pillager Caravans](https://modrinth.com/project/pillager-caravans) `3.0.1`
 - [Platform](https://modrinth.com/project/platform) `1.4.2`
 - [Polymorph](https://modrinth.com/project/polymorph) `1.2.0+1.21.1`
 - [Portable Hole](https://modrinth.com/project/portable-hole) `v21.1.0-1.21.1-NeoForge`
@@ -94,6 +92,7 @@
 - [Stony Cliffs Are Cool](https://modrinth.com/project/stony-cliffs-are-cool) `1.1.2`
 - [Storage Labels](https://modrinth.com/project/labels) `1.21-2.1.1`
 - [Stormie's Spiders](https://modrinth.com/project/stormies-spiders) `3.3.2-neoforge`
+- [Subtle Effects](https://modrinth.com/project/subtle-effects) `1.15.3`
 - [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-4.1.4`
 - [TerraBlender](https://modrinth.com/project/terrablender) `4.1.0.8`
 - [Thief](https://modrinth.com/project/thief) `1.2.7`

@@ -133,12 +133,8 @@
       "sha1": "938b97cf2c283abadc0b2bdca6c19cdb5ab24443"
     },
     {
-      "path": "content/mods/fragmentum.json",
-      "sha1": "85266c57bc9f2c487b14b7064ae50167ded1c901"
-    },
-    {
       "path": "content/mods/fzzy-config.json",
-      "sha1": "835d509bb530df11a62eecf2c77e33c4baba3464"
+      "sha1": "20dbe039b0719237239be9b314f1a78728db2e90"
     },
     {
       "path": "content/mods/geckolib.json",
@@ -245,10 +241,6 @@
       "sha1": "4837660e0b49a3f2969b23935545ac25765d70bd"
     },
     {
-      "path": "content/mods/pillager-caravans.json",
-      "sha1": "8bfb3c444ec557f26dab4506e6c8f7fa926f3a47"
-    },
-    {
       "path": "content/mods/platform.json",
       "sha1": "63086d419a197f8464b70a82a47b4156ddab526d"
     },
@@ -319,6 +311,10 @@
     {
       "path": "content/mods/stormies-spiders.json",
       "sha1": "5c8bee3f665ee3cd6b555c7200047e85c7f2f277"
+    },
+    {
+      "path": "content/mods/subtle-effects.json",
+      "sha1": "99446192c9eb8ff37c357690a08a8b8cf595aefb"
     },
     {
       "path": "content/mods/supplementaries.json",
@@ -438,7 +434,7 @@
     },
     {
       "path": "overrides/config/amendments-common.toml",
-      "sha1": "97178dbce25e5d619e71d149681a44444d719762"
+      "sha1": "52df90adae6dc13ee51d665a138a10c823192de3"
     },
     {
       "path": "overrides/config/appleskin-client.toml",
@@ -590,7 +586,7 @@
     },
     {
       "path": "overrides/config/dsurround/dsurround.json",
-      "sha1": "fe44e33f907fb9272b28666b67497a26f7439e4d"
+      "sha1": "c49c6ac5f7b654508769c3c72c7b04478f947af1"
     },
     {
       "path": "overrides/config/dsurround/soundconfig.json",
@@ -726,7 +722,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "500a04533557737f3eadaf5e9a4dc13b04022005"
+      "sha1": "493a641131b4c62af5b7e4c871f6b01a7ab70950"
     },
     {
       "path": "overrides/config/jade/hide-blocks.json",
@@ -862,7 +858,7 @@
     },
     {
       "path": "overrides/config/jei/world/server/Steamed Hams (150_251_116_89 19000)/lookupHistory.json",
-      "sha1": "9100b83c9bb37278d6bf79a4b83a564284cb8c1c"
+      "sha1": "c6b84f51b7e69a744d8f37af49e78f3b3e19d62b"
     },
     {
       "path": "overrides/config/justhammers.json",
@@ -1046,11 +1042,11 @@
     },
     {
       "path": "overrides/config/scholar-common.toml",
-      "sha1": "658ce718d79a11e2ed428bb68d4c222d8c85131f"
+      "sha1": "11af9d477a00b1361099a334242dec67640f21ec"
     },
     {
       "path": "overrides/config/shouldersurfing-client.toml",
-      "sha1": "1631b5caaf841e4e30acdbb6b9da46bb4d4f8ae8"
+      "sha1": "5b72dcd05097022aabcc20cce6add9739b41f445"
     },
     {
       "path": "overrides/config/sinew-common.toml",
@@ -1142,23 +1138,23 @@
     },
     {
       "path": "overrides/config/subtle_effects/blocks.toml",
-      "sha1": "bcad3020c400284b4c061fdaeb6346bbea353aeb"
+      "sha1": "4119de661ae6cf5be85daff5f12241fba27319d2"
     },
     {
       "path": "overrides/config/subtle_effects/entities.toml",
-      "sha1": "e9c6ea3b0d3283aa081bf1292651a017713fad49"
+      "sha1": "4bca990a0cfbb13742b1f812f7578374f8deb078"
     },
     {
       "path": "overrides/config/subtle_effects/environment.toml",
-      "sha1": "7721a38d57d95f8d7b076ce65d6b65743421e20d"
+      "sha1": "90f16b67bd33b5ae191a659711c42c3660d2d4b3"
     },
     {
       "path": "overrides/config/subtle_effects/general.toml",
-      "sha1": "fe8d9926c6f2738e050fa451672444c5ab3e076e"
+      "sha1": "066b750584c04b78911e51d32aabcdfaaa9c3c77"
     },
     {
       "path": "overrides/config/subtle_effects/items.toml",
-      "sha1": "22441f163a7d580c9225e66bdab2e2c511145556"
+      "sha1": "879727eceee1a21103f2775d37260b6a2506bd02"
     },
     {
       "path": "overrides/config/supplementaries-client.toml",
@@ -1286,7 +1282,7 @@
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "8211913339e9935fd1a14ff3af026d780acac50a"
+      "sha1": "049adf7d8a3fd65435bbc221ce63450549043cec"
     },
     {
       "path": "overrides/servers.dat",

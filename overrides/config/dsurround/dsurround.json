@@ -220,7 +220,7 @@
   "compassAndClockOptions": {
     // Style of compass rendering, or NONE for no compass display
     // Values: NONE, OPAQUE, TRANSPARENT, OPAQUE_WITH_INDICATOR, TRANSPARENT_WITH_INDICATOR, ROSE_1, ROSE_2, ROSE_3, default: "TRANSPARENT_WITH_INDICATOR"
-    "compassStyle": "TRANSPARENT",
+    "compassStyle": "NONE",
     // Style of clock rendering, or NONE for no clock display
     // Values: NONE, TEXT, POCKET_WATCH, POCKET_WATCH_WITH_TEXT, default: "POCKET_WATCH"
     "clockStyle": "NONE",
