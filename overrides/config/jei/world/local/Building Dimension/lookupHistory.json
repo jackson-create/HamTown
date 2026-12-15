@@ -1,5 +1,7 @@
 [
   {"version":1},
+  {"ingredient":{"id":"mynethersdelight:golden_trophy"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mynethersdelight:hoglin_trophy"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"caverns_and_chasms:floodlight"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"caverns_and_chasms:frosted_glass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"abundant_atmosphere:mud_lamp"},"type":"item_stack","bookmarkType":"INGREDIENT"},

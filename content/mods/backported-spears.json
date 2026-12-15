@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "rVUtrHuM",
       "slug": "backported-spears",
-      "versionId": "FROwtXRs",
-      "versionNumber": "1.8.0",
-      "filename": "spear-backport-neoforge-1.8.0-1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/rVUtrHuM/versions/FROwtXRs/spear-backport-neoforge-1.8.0-1.21.1.jar",
-      "sha1": "944b22a7fa34c1e87e70f4558c9164d950646dd6",
-      "sha512": "fa6e48ad8a8f9649e6fb20558d320c37fe63c48e9105dc21ae58ca8a7df7421909e7cea467f2280b56edbe456356ad4d04b54aad90721c0bfa0ef0dff3011cf8",
-      "fileSize": 421287
+      "versionId": "XmobtMNK",
+      "versionNumber": "1.8.1",
+      "filename": "spear-backport-neoforge-1.8.1-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/rVUtrHuM/versions/XmobtMNK/spear-backport-neoforge-1.8.1-1.21.1.jar",
+      "sha1": "2001c03b2429bdf4dbe0c855a102b32538cd716b",
+      "sha512": "6cd55b6d01d32827ce8a2e94f0b844646722cd45a72d1d1b4f31c2e3e31b557fa5f081fd4ce04e96734085186fb0eeb49f0eec4b71854e13d42609a6ebb5cf15",
+      "fileSize": 427083
     }
   },
   "dependents": [],
